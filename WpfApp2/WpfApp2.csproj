@@ -1,0 +1,29 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <UseWPF>true</UseWPF>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <None Remove="bishop.png" />
+    <None Remove="happy.png" />
+    <None Remove="knight.png" />
+    <None Remove="queen.png" />
+    <None Remove="rook.png" />
+    <None Remove="sad.png" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Resource Include="bishop.png" />
+    <Resource Include="happy.png" />
+    <Resource Include="knight.png" />
+    <Resource Include="queen.png" />
+    <Resource Include="rook.png" />
+    <Resource Include="sad.png" />
+  </ItemGroup>
+
+</Project>
